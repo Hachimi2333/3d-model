@@ -1,0 +1,119 @@
+隐杏珠 · 浴衣粘土人  /  隠 杏珠・浴衣デフォルメフィギュア  /  Anju Nabari · Yukata Chibi
+Nabari_Anju_Chibi.blend  |  V0.1
+
+原作 / Original work
+ライムライト・レモネードジャム  © YUZUSOFT/JUNOS INC.
+https://www.project-3lj.com/
+
+官方指南 / 公式ガイドライン / Official guidelines
+https://www.yuzu-soft.com/ja/post/56/著作権に関するガイドライン.html
+
+模型制作 / モデル制作 / 3D model
+© 2026 Hachimi2333
+https://github.com/Hachimi2333/3d-model
+
+署名示例 / クレジット例 / Suggested credit
+3D Model: Hachimi2333
+Base mesh: Tripo  /  Refinement: GPT-6.3 Astra + Blender
+Character: 隠 杏珠 — ライムライト・レモネードジャム
+© YUZUSOFT/JUNOS INC.
+
+
+中文  |  版权与使用规范
+────────────────────────────────────────
+
+本模型为非官方同人作品。原作、角色及角色设计的权利归各原权利人所有。
+以下条款仅适用于 Hachimi2333 有权授权的模型、贴图及随附资源中的原创部分。
+使用时请同时遵守原作方的二次创作指南。
+
+允许的使用
+  • 个人非商业用途下，可学习建模、摆姿、渲染、修改模型和转换格式。
+  • 可公开分享自己制作的非商业静态图和动画。请在作品、简介或片尾
+    标注模型作者和原作出处，署名格式可参考上方示例。
+  • 使用修改版制作作品时，请说明模型经过修改。
+
+禁止事项
+  • 禁止将本模型用于色情露骨内容、极端血腥暴力、仇恨或歧视宣传、
+    骚扰、诽谤、诈骗，以及侵犯他人隐私或其他合法权益的内容。
+  • 禁止冒认模型作者、冒充官方发布，或虚构原作方或模型作者的背书。
+  • 未经许可，禁止上传、出售、赠送或再分发模型、贴图及拆出的部件。
+    此项也适用于改模、格式转换版，以及可提取模型的工程或应用。
+    如需分享，请提供本项目链接。
+  • 未经相关权利人事先许可，禁止用于付费委托、广告、商品销售或
+    其他商业活动。
+
+适用范围
+  上述条款适用于模型、贴图和随附预览图。建模脚本（source/*.py）按
+  GNU GPL 第 3 版或任何后续版本授权。上述限制不适用于脚本代码。
+  脚本许可证全文见仓库中的 nabari-anju-chibi/LICENSES/GPL-3.0-or-later.txt。
+
+
+日本語  |  著作権と利用規約
+────────────────────────────────────────
+
+本モデルは非公式の二次創作物です。原作、キャラクターおよびデザインに
+関する権利は各権利者に帰属します。本規約はモデル、テクスチャ、同梱素材の
+うち、Hachimi2333 が許諾できる独自制作部分にのみ適用されます。
+原作の二次創作ガイドラインも併せてお守りください。
+
+利用できること
+  • 個人の非営利目的での学習、ポーズ作成、レンダリング、改変、
+    ファイル形式の変換が可能です。
+  • ご自身で制作した非営利の静止画や動画を公開できます。作品内、
+    説明欄またはエンドクレジットにモデル制作者と原作を明記してください。
+    表記例は冒頭をご覧ください。
+  • 改変したモデルを使用した場合は、その旨を明記してください。
+
+禁止事項
+  • 露骨な性的表現、過度に残虐な暴力表現、差別や憎悪の扇動、嫌がらせ、
+    誹謗中傷、詐欺、プライバシー侵害など他者の権利を侵害する用途。
+  • 自作と偽る行為、公式作品と誤認させる表示、原作の権利者やモデル
+    制作者が推薦しているかのように偽る行為。
+  • モデル、テクスチャ、抽出したパーツの無断アップロード、販売、譲渡、
+    再配布。改変版、形式変換版、モデルを抽出できるプロジェクトや
+    アプリへの同梱も含みます。紹介の際は本プロジェクトにリンクしてください。
+  • 関係する権利者の事前許諾を得ずに行う有償依頼、広告、商品販売などの
+    営利目的での利用。
+
+適用範囲
+  上記の規約はモデル、テクスチャ、同梱のプレビュー画像に適用されます。
+  制作スクリプト（source/*.py）は GNU GPL バージョン3以降で提供され、
+  上記の制限はコードに適用されません。ライセンス全文はリポジトリの
+  nabari-anju-chibi/LICENSES/GPL-3.0-or-later.txt をご覧ください。
+
+
+English  |  Copyright and terms of use
+────────────────────────────────────────
+
+This is an unofficial fan model. The original work, character and design
+belong to their respective rights holders. These terms cover only the
+original contributions to the model, textures and accompanying assets
+that Hachimi2333 has the right to license. Please also follow the original
+publisher’s fan-work guidelines linked above.
+
+Permitted uses
+  • You may study, pose, render, modify and convert the model for personal,
+    noncommercial use.
+  • You may publish your own noncommercial stills and animations. Credit
+    the model creator and original work in the piece, its description or
+    the end credits. See the suggested credit above.
+  • If you use a modified model, indicate that you made changes.
+
+Prohibited uses
+  • Do not use the model for sexually explicit content, extreme graphic
+    violence, incitement to hatred or discrimination, harassment, defamation,
+    fraud, invasions of privacy or other violations of anyone’s rights.
+  • Do not claim authorship, present the model as official or falsely imply
+    endorsement by the original rights holders or the model creator.
+  • Do not upload, sell, give away or redistribute the model, textures or
+    extracted parts without permission. This includes modified or converted
+    versions and projects or apps that allow model extraction. To share
+    the model, link to this project.
+  • Paid commissions, advertising, merchandise and other commercial uses
+    require prior permission from the relevant rights holders.
+
+Scope
+  These terms apply to the model, textures and included preview images.
+  The modeling scripts (source/*.py) are licensed under the GNU GPL,
+  version 3 or any later version. The restrictions above do not apply
+  to the code. See nabari-anju-chibi/LICENSES/GPL-3.0-or-later.txt in the repository.

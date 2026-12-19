@@ -1,0 +1,67 @@
+{
+  "parts/01.blend": {
+    "01  /  拨片  •  Pick": "01  /  拨片  •  Pick",
+    "02  /  持拨片的手  •  Picking hand": "02  /  持拨片的手  •  Picking hand",
+    "03  /  按弦的手  •  Fretting hand": "03  /  按弦的手  •  Fretting hand"
+  },
+  "parts/02.blend": {
+    "04  /  琴身与琴颈  •  Cherry guitar": "04  /  琴身与琴颈  •  Cherry guitar"
+  },
+  "parts/03.blend": {
+    "05  /  脸与耳  •  Portrait": "05  /  脸与耳  •  Portrait"
+  },
+  "parts/04.blend": {
+    "06  /  短发与鬓发  •  Bob": "06  /  短发与鬓发  •  Bob"
+  },
+  "parts/05.blend": {
+    "07  /  刘海  •  Fringe": "07  /  刘海  •  Fringe",
+    "08  /  发髻 · 右  •  Bun R": "08  /  发髻 · 右  •  Bun R",
+    "09  /  发髻 · 左  •  Bun L": "09  /  发髻 · 左  •  Bun L",
+    "10  /  玫瑰 · 上  •  Rose A": "10  /  玫瑰 · 上  •  Rose A"
+  },
+  "parts/06.blend": {
+    "11  /  玫瑰 · 下  •  Rose B": "11  /  玫瑰 · 下  •  Rose B",
+    "12  /  发带  •  Ribbon": "12  /  发带  •  Ribbon",
+    "13  /  振袖 · 右  •  Sleeve R": "13  /  振袖 · 右  •  Sleeve R",
+    "14  /  振袖 · 左  •  Sleeve L": "14  /  振袖 · 左  •  Sleeve L"
+  },
+  "parts/07.blend": {
+    "15  /  袖口 · 右  •  Cuff R": "15  /  袖口 · 右  •  Cuff R",
+    "16  /  袖口 · 左  •  Cuff L": "16  /  袖口 · 左  •  Cuff L",
+    "17  /  背带  •  Strap": "17  /  背带  •  Strap"
+  },
+  "parts/08.blend": {
+    "18  /  腰带  •  Obi": "18  /  腰带  •  Obi",
+    "19  /  带结  •  Sash bow": "19  /  带结  •  Sash bow",
+    "20  /  身頃与衣襟  •  Bodice": "20  /  身頃与衣襟  •  Bodice"
+  },
+  "parts/09.blend": {
+    "21  /  裙身  •  Skirt": "21  /  裙身  •  Skirt"
+  },
+  "parts/10.blend": {
+    "22  /  裙裾褶边  •  Ruffled hem": "22  /  裙裾褶边  •  Ruffled hem",
+    "23  /  裙衬  •  Lining": "23  /  裙衬  •  Lining",
+    "24  /  腿 · 右  •  Leg R": "24  /  腿 · 右  •  Leg R",
+    "25  /  足袋 · 右  •  Tabi R": "25  /  足袋 · 右  •  Tabi R"
+  },
+  "parts/11.blend": {
+    "26  /  木屐 · 右  •  Sole R": "26  /  木屐 · 右  •  Sole R",
+    "27  /  腿 · 左  •  Leg L": "27  /  腿 · 左  •  Leg L",
+    "28  /  足袋 · 左  •  Tabi L": "28  /  足袋 · 左  •  Tabi L",
+    "29  /  木屐 · 左  •  Sole L": "29  /  木屐 · 左  •  Sole L",
+    "30  /  前领饰边  •  Lace collar": "30  /  前领饰边  •  Lace collar",
+    "31  /  后领饰边  •  Neck trim": "31  /  后领饰边  •  Neck trim",
+    "32  /  鼻绪 · 右  •  Sandal strap R": "32  /  鼻绪 · 右  •  Sandal strap R",
+    "33  /  鼻绪 · 左  •  Sandal strap L": "33  /  鼻绪 · 左  •  Sandal strap L",
+    "34  /  旋钮 · 一  •  Knob 1": "34  /  旋钮 · 一  •  Knob 1",
+    "35  /  旋钮 · 二  •  Knob 2": "35  /  旋钮 · 二  •  Knob 2",
+    "36  /  旋钮 · 三  •  Knob 3": "36  /  旋钮 · 三  •  Knob 3",
+    "37  /  拨档开关  •  Selector": "37  /  拨档开关  •  Selector",
+    "38  /  弦钮 · 1  •  Tuner 1": "38  /  弦钮 · 1  •  Tuner 1",
+    "39  /  弦钮 · 2  •  Tuner 2": "39  /  弦钮 · 2  •  Tuner 2",
+    "40  /  弦钮 · 3  •  Tuner 3": "40  /  弦钮 · 3  •  Tuner 3",
+    "41  /  弦钮 · 4  •  Tuner 4": "41  /  弦钮 · 4  •  Tuner 4",
+    "42  /  弦钮 · 5  •  Tuner 5": "42  /  弦钮 · 5  •  Tuner 5",
+    "43  /  弦钮 · 6  •  Tuner 6": "43  /  弦钮 · 6  •  Tuner 6"
+  }
+}
